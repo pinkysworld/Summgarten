@@ -44,3 +44,6 @@ html[lang=de] [data-l=de],html[lang=en] [data-l=en]{display:revert}
 video.shot{background:#000}
 
 .store-badge{display:inline-block;vertical-align:middle;margin:6px}
+
+h1{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:480px){h1{font-size:min(2.2rem,8.4vw)}}
